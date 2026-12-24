@@ -3,7 +3,7 @@
 name: Deploy Hugo site to Pages
 
 env:
-  HUGO_VERSION: 0.173.0
+  HUGO_VERSION: 0.173.1
 
 on:
   # Runs on pushes targeting the default branch
